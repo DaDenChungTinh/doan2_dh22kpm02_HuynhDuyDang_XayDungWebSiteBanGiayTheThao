@@ -1,0 +1,2566 @@
+[
+	{
+		"name": "Adidas Copa Pure IV League TF",
+		"slug": "adidas-copa-pure-iv-league-tf",
+		"_brandSlug": "adidas",
+		"_categorySlug": "giay-san-co-nhan-tao",
+		"description": "Dòng giày bóng đá cổ điển bằng da thật, mang lại cảm giác chạm bóng êm ái và sự thoải mái tối đa trên mặt sân cỏ nhân tạo.",
+		"price": 1950000,
+		"discountPrice": 1800000,
+		"rating": 4.6,
+		"numReviews": 15,
+		"isPublished": true,
+		"variants": [
+			{
+				"color": "White/Silver",
+				"hexCode": "#FFFFFF",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771838896/1_aty26o.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771838895/2_buqyss.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771838895/3_wo2k5g.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771838895/4_h4inhf.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771838896/5_sqs3o9.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "ADI-COPA-WHT-SLV",
+				"price": 1950000
+			}
+		]
+	},
+	{
+		"name": "Adidas F50 League TF",
+		"slug": "adidas-f50-league-tf",
+		"_brandSlug": "adidas",
+		"_categorySlug": "giay-san-co-nhan-tao",
+		"description": "Sự trở lại của huyền thoại tốc độ F50. Trọng lượng siêu nhẹ cùng bộ đế TF bám sân giúp những pha bứt tốc trở nên không thể cản phá.",
+		"price": 2100000,
+		"discountPrice": 0,
+		"rating": 4.8,
+		"numReviews": 30,
+		"isPublished": true,
+		"variants": [
+			{
+				"color": "Blue/Pink",
+				"hexCode": "#0000FF",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771838917/1_kdfj10.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771838917/2_jhbgpm.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771838917/3_gzsjyh.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771838918/4_tgr8rd.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771838917/5_gxxza6.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "ADI-F50-BLU-PNK",
+				"price": 2100000
+			},
+			{
+				"color": "Blue/Pink Alternate",
+				"hexCode": "#FFC0CB",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839112/1_kzcouu.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839112/2_ompjce.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839112/3_skgw3k.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839112/4_dp0c9j.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839112/5_pu8htd.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "ADI-F50-BLU-PNK-ALT",
+				"price": 2100000
+			},
+			{
+				"color": "Orange/Blue",
+				"hexCode": "#FFA500",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839166/1_s4b9ro.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839166/2_cyhfcj.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839166/3_zxunkx.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839167/4_e9werm.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839169/5_ykq6qq.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "ADI-F50-ORG-BLU",
+				"price": 2100000
+			},
+			{
+				"color": "Purple/White/Yellow",
+				"hexCode": "#800080",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839174/1_fso5xn.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839175/2_uc21rr.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839175/3_atoj1l.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839176/4_mltqer.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839184/5_x81suf.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "ADI-F50-PURP-WHT",
+				"price": 2100000
+			},
+			{
+				"color": "Black/Silver/Yellow",
+				"hexCode": "#000000",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839260/1_dvhtyd.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839260/2_wrv1kf.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839261/3_vrgzfn.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839261/4_ek9z1x.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839265/5_hhtkws.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "ADI-F50-BLK-SLV",
+				"price": 2100000
+			},
+			{
+				"color": "Solar Yellow",
+				"hexCode": "#CCFF00",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839270/1_agv7yx.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839271/2_rvwhqt.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839271/3_zluunr.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839272/4_vg57oj.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839276/5_je8ldx.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "ADI-F50-SYEL",
+				"price": 2100000
+			}
+		]
+	},
+	{
+		"name": "Adidas F50 Messi League TF",
+		"slug": "adidas-f50-messi-league-tf",
+		"_brandSlug": "adidas",
+		"_categorySlug": "giay-san-co-nhan-tao",
+		"description": "Phiên bản F50 đặc biệt lấy cảm hứng từ Lionel Messi. Thiết kế dành riêng cho những pha rê dắt lắt léo.",
+		"price": 2200000,
+		"discountPrice": 1990000,
+		"rating": 4.9,
+		"numReviews": 45,
+		"isPublished": true,
+		"variants": [
+			{
+				"color": "Mint Green/White",
+				"hexCode": "#98FF98",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839317/1_zc91h9.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839317/2_wn6svp.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839318/3_cyzsww.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839322/4_tqi3sp.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839323/5_i228lj.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "ADI-F50-MESSI-MINT",
+				"price": 2200000
+			}
+		]
+	},
+	{
+		"name": "Adidas F50 Pro TF",
+		"slug": "adidas-f50-pro-tf",
+		"_brandSlug": "adidas",
+		"_categorySlug": "giay-san-co-nhan-tao",
+		"description": "Phân khúc Pro cao cấp của dòng F50. Upper mỏng nhẹ cùng lớp đệm Lightstrike mang lại phản hồi năng lượng cực tốt.",
+		"price": 3200000,
+		"discountPrice": 0,
+		"rating": 4.8,
+		"numReviews": 20,
+		"isPublished": true,
+		"variants": [
+			{
+				"color": "Pink",
+				"hexCode": "#FFC0CB",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839459/1_goitke.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839460/2_zezp7e.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839460/3_g4w6pn.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839461/4_i2qs6n.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839462/5_ovqtiw.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "ADI-F50-PRO-PNK",
+				"price": 3200000
+			},
+			{
+				"color": "Orange/Blue",
+				"hexCode": "#FFA500",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839469/1_jeav0p.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839470/2_nlcj4w.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839471/3_wh8wdp.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839472/4_eoxakn.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839475/5_uxrssa.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "ADI-F50-PRO-ORG-BLU",
+				"price": 3200000
+			}
+		]
+	},
+	{
+		"name": "Adidas Predator 25 League L TF",
+		"slug": "adidas-predator-25-league-l-tf",
+		"_brandSlug": "adidas",
+		"_categorySlug": "giay-san-co-nhan-tao",
+		"description": "Kỷ niệm 25 năm dòng giày Predator huyền thoại. Các vân cao su Strikeskin hỗ trợ kiểm soát và xoáy bóng hoàn hảo.",
+		"price": 2300000,
+		"discountPrice": 0,
+		"rating": 4.7,
+		"numReviews": 35,
+		"isPublished": true,
+		"variants": [
+			{
+				"color": "Black/Solar Yellow",
+				"hexCode": "#000000",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839486/1_kstu4o.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839487/2_knnng1.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839487/3_y5v8vb.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839491/5_f8ly73.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839491/4_xkogdh.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "ADI-PRED25-BLK-SYEL",
+				"price": 2300000
+			},
+			{
+				"color": "Orange/Blue",
+				"hexCode": "#FFA500",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839496/1_ebq7zo.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839500/2_c8crjk.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839500/3_dbqeif.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839503/4_j5ca1b.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839506/5_yap1vf.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "ADI-PRED25-ORG-BLU",
+				"price": 2300000
+			}
+		]
+	},
+	{
+		"name": "Adidas Predator Accuracy.1 TF",
+		"slug": "adidas-predator-accuracy-1-tf",
+		"_brandSlug": "adidas",
+		"_categorySlug": "giay-san-co-nhan-tao",
+		"description": "Độ chính xác tuyệt đối. Phân khúc .1 cao cấp nhất chuyên dành cho mặt sân cỏ nhân tạo với bộ đệm Bounce siêu êm.",
+		"price": 3500000,
+		"discountPrice": 3100000,
+		"rating": 4.9,
+		"numReviews": 18,
+		"isPublished": true,
+		"variants": [
+			{
+				"color": "White/Solar Yellow",
+				"hexCode": "#FFFFFF",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839671/1_tvzl29.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839671/2_il5mcr.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839671/3_slwk8t.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839671/4_ybdwhe.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839672/5_ey4miq.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "ADI-PRED-ACC1-WHT",
+				"price": 3500000
+			}
+		]
+	},
+	{
+		"name": "Adidas X Crazyfast League TF",
+		"slug": "adidas-x-crazyfast-league-tf",
+		"_brandSlug": "adidas",
+		"_categorySlug": "giay-san-co-nhan-tao",
+		"description": "Tốc độ chớp nhoáng. Lớp upper Aeropacity Speedskin mang lại cảm giác bóng thật chân và trọng lượng tối ưu.",
+		"price": 1950000,
+		"discountPrice": 0,
+		"rating": 4.5,
+		"numReviews": 22,
+		"isPublished": true,
+		"variants": [
+			{
+				"color": "Neon Yellow/Black",
+				"hexCode": "#CCFF00",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839723/1_zabm1j.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839724/2_icq6ln.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839725/3_jj8n9q.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839730/4_k0pnft.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839730/5_vnm2u7.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "ADI-XCRAZY-NEON-BLK",
+				"price": 1950000
+			}
+		]
+	},
+	{
+		"name": "Adidas X Speedportal.3 TF",
+		"slug": "adidas-x-speedportal-3-tf",
+		"_brandSlug": "adidas",
+		"_categorySlug": "giay-san-co-nhan-tao",
+		"description": "Mở ra cổng không gian tốc độ. Thiết kế ôm chân với đệm gót EVA hỗ trợ sự ổn định khi chuyển hướng nhanh.",
+		"price": 1800000,
+		"discountPrice": 1500000,
+		"rating": 4.4,
+		"numReviews": 40,
+		"isPublished": true,
+		"variants": [
+			{
+				"color": "Orange/Black",
+				"hexCode": "#FFA500",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839737/1_bpi7ox.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839740/2_mtbf8a.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839741/3_da3fww.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839742/4_ojopeg.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839745/5_dswv7u.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "ADI-XSPEED-ORG-BLK",
+				"price": 1800000
+			}
+		]
+	},
+	{
+		"name": "Nike Phantom GX 2 / Luna 2 Academy TF",
+		"slug": "nike-phantom-gx2-luna2-academy-tf",
+		"_brandSlug": "nike",
+		"_categorySlug": "giay-san-co-nhan-tao",
+		"description": "Dòng sản phẩm kiểm soát bóng đỉnh cao của Nike với lưới phủ NikeSkin mở rộng vùng tiếp xúc bóng.",
+		"price": 2100000,
+		"discountPrice": 0,
+		"rating": 4.6,
+		"numReviews": 25,
+		"isPublished": true,
+		"variants": [
+			{
+				"color": "Blue/White (GX 2)",
+				"hexCode": "#0000FF",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839749/1_ukswlt.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839750/2_ationl.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839752/3_arftlq.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839755/4_xbgumg.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771839756/5_vwlvxr.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "NIKE-PHAN-GX2-BLU",
+				"price": 2100000
+			},
+			{
+				"color": "Orange/Blue (Haaland Edition)",
+				"hexCode": "#FFA500",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771840148/1_ytjr38.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771840150/2_x10bc2.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771840150/3_falltd.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771840312/4_mnb4be.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771840154/5_vs3ece.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "NIKE-PHAN-GX2-HLD",
+				"price": 2200000
+			},
+			{
+				"color": "Mint Green (Luna 2)",
+				"hexCode": "#98FF98",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771840352/1_k4aij7.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771840353/2_jxzjme.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771840356/3_ojqkjm.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771840358/4_mlorq2.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771840359/5_zi6onc.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "NIKE-PHAN-LN2-MINT",
+				"price": 2100000
+			},
+			{
+				"color": "Coral Pink (Luna 2)",
+				"hexCode": "#FFC0CB",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771840378/1_gflduf.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771840380/2_xovsne.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771840383/3_ncyn3v.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771840390/4_gqazxf.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771840391/5_g5ft3q.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "NIKE-PHAN-LN2-PNK",
+				"price": 2100000
+			}
+		]
+	},
+	{
+		"name": "Nike Tiempo Ligera/Maestro TF",
+		"slug": "nike-tiempo-ligera-maestro-tf",
+		"_brandSlug": "nike",
+		"_categorySlug": "giay-san-co-nhan-tao",
+		"description": "Dòng giày huyền thoại với chất liệu da đem lại sự thoải mái tuyệt đối cho đôi bàn chân.",
+		"price": 1900000,
+		"discountPrice": 0,
+		"rating": 4.5,
+		"numReviews": 10,
+		"isPublished": true,
+		"variants": [
+			{
+				"color": "Black/Navy Blue",
+				"hexCode": "#000000",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771841820/1_i7yk4j.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771841821/2_zprj2g.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771841821/3_vbxhfe.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771841823/4_ywkrnh.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771841827/5_np0tst.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "NIKE-TIEMPO-BLK-NVY",
+				"price": 1900000
+			},
+			{
+				"color": "White/Black",
+				"hexCode": "#FFFFFF",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771841832/1_ayc8j4.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771841834/2_vhiqip.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771841836/3_gh2jn3.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771841839/4_j9k6vy.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771841841/5_f9e5g0.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "NIKE-TIEMPO-WHT-BLK",
+				"price": 1900000
+			},
+			{
+				"color": "White/Blue",
+				"hexCode": "#315DBE",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771841844/1_vhbsyq.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771841845/2_lpcjdp.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771841848/3_wqjjym.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771841865/4_usvb6n.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771841878/5_tia76e.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "NIKE-TIEMPO-WHT-BLU",
+				"price": 1900000
+			}
+		]
+	},
+	{
+		"name": "Nike Zoom Mercurial 10",
+		"slug": "nike-zoom-mercurial-academy-tf",
+		"_brandSlug": "nike",
+		"_categorySlug": "giay-san-co-nhan-tao",
+		"description": "Phân khúc phổ thông của dòng giày bứt tốc quốc dân. Trang bị đệm Zoom Air túi nhỏ ở gót giúp đàn hồi tốt hơn.",
+		"price": 2300000,
+		"discountPrice": 0,
+		"rating": 4.8,
+		"numReviews": 60,
+		"isPublished": true,
+		"variants": [
+			{
+				"color": "Yellow/Orange (KM Edition)",
+				"hexCode": "#FFFF00",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771842049/1_n2k9po.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771842045/2_tr4dxe.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771842048/3_rprndb.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771842048/4_rp6esr.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771842050/5_dkzckk.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "NIKE-MERC-KM-YEL",
+				"price": 2400000
+			},
+			{
+				"color": "Peach/Teal (KM Edition)",
+				"hexCode": "#FFDAB9",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771842057/1_mmwxod.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771842059/2_ufn1rs.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771842059/3_dapjxi.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771842065/4_qqqgsq.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771842064/5_ab9crh.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "NIKE-MERC-KM-PCH",
+				"price": 2400000
+			},
+			{
+				"color": "Black/Blue",
+				"hexCode": "#000000",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771842070/1_xclobl.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771842070/2_vkzdiv.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771842076/3_unl4sl.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771842082/4_i9pjsj.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771842082/5_gltrgf.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "NIKE-MERC-ACA-BLK",
+				"price": 2300000
+			},
+			{
+				"color": "Fuchsia/Orange",
+				"hexCode": "#800080",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771842279/1_twsnju.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771842281/2_z1itil.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771842286/3_eht5c8.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771842328/4_azcslo.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771842327/5_q3q84t.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "NIKE-MERC-ACA-FUC",
+				"price": 2300000
+			},
+			{
+				"color": "Red/White",
+				"hexCode": "#FF0000",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771842376/1_ku5f6b.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771842384/2_rrdz6f.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771842384/3_yqcrjx.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771842390/4_jrvkng.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771842394/5_j26nnv.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "NIKE-MERC-ACA-RED",
+				"price": 2300000
+			}
+		]
+	},
+	{
+		"name": "Nike Zoom Mercurial Vapor 16 Pro TF",
+		"slug": "nike-zoom-mercurial-vapor-16-pro-tf",
+		"_brandSlug": "nike",
+		"_categorySlug": "giay-san-co-nhan-tao",
+		"description": "Phân khúc Pro với sợi dệt Flyknit ôm sát bàn chân, cùng đệm Zoom Air kích thước lớn mang lại độ phản hồi cực căng.",
+		"price": 3400000,
+		"discountPrice": 3200000,
+		"rating": 4.9,
+		"numReviews": 28,
+		"isPublished": true,
+		"variants": [
+			{
+				"color": "Blue/White",
+				"hexCode": "#0000FF",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771842518/1_synztm.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771842519/2_ejso4b.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771842524/3_frhjfc.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771842526/4_nbevzl.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771842530/5_w3gmew.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "NIKE-VAPOR-PRO-BLU",
+				"price": 3400000
+			},
+			{
+				"color": "Red/White",
+				"hexCode": "#FF0000",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771896012/1_fwmyj3.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771896012/2_wurp76.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771896012/3_jedv1w.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771896012/4_cmclcj.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771896013/5_oi1rsx.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "NIKE-VAPOR-PRO-RED",
+				"price": 3400000
+			}
+		]
+	},
+	{
+		"name": "Puma Future 8 Pro Cage",
+		"slug": "puma-future-8-pro-cage",
+		"_brandSlug": "puma",
+		"_categorySlug": "giay-san-co-nhan-tao",
+		"description": "Dải băng FuzionFit nén chặt bàn chân giúp bạn bứt phá linh hoạt mà không cần phải thắt dây quá chặt.",
+		"price": 2800000,
+		"discountPrice": 2500000,
+		"rating": 4.7,
+		"numReviews": 12,
+		"isPublished": true,
+		"variants": [
+			{
+				"color": "Black/Purple",
+				"hexCode": "#000000",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771896106/1_lypelf.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771896106/2_ncoqxa.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771896112/3_gfe3yq.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771896111/4_k1s1nr.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771896112/5_lfdjzb.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "PUMA-FUT8-BLK-PURP",
+				"price": 2800000
+			},
+			{
+				"color": "Luminous Green/Black",
+				"hexCode": "#39FF14",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771896154/1_qgppra.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771896153/2_jhvelz.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771896178/3_da660m.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771896177/4_oy6l41.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771896159/5_bxlr1p.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "PUMA-FUT8-GRN-BLK",
+				"price": 2800000
+			},
+			{
+				"color": "White/Orange",
+				"hexCode": "#FFFFFF",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771896180/1_ftzbkz.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771896204/2_aq3iez.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771896225/3_f98r3x.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771896328/4_m2mpoi.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771896230/5_zaqxhs.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "PUMA-FUT8-WHT-ORG",
+				"price": 2800000
+			}
+		]
+	},
+	{
+		"name": "Puma King Match TT",
+		"slug": "puma-king-tt",
+		"_brandSlug": "puma",
+		"_categorySlug": "giay-san-co-nhan-tao",
+		"description": "Puma King với công nghệ K-Better thay thế da Kangaroo truyền thống, mang lại cảm giác mềm mại thân thiện với môi trường.",
+		"price": 2200000,
+		"discountPrice": 0,
+		"rating": 4.5,
+		"numReviews": 8,
+		"isPublished": true,
+		"variants": [
+			{
+				"color": "Yellow/Black",
+				"hexCode": "#FFFF00",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771896409/1_fwetzm.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771896409/2_irglae.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771896411/3_hl3rfp.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771896410/4_vxz4uj.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771896410/5_udhaua.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "PUMA-KING-MAT-YEL",
+				"price": 1900000
+			}
+		]
+	},
+	{
+		"name": "Puma Ultra Match TT",
+		"slug": "puma-ultra-match-tt",
+		"_brandSlug": "puma",
+		"_categorySlug": "giay-san-co-nhan-tao",
+		"description": "Khung sườn siêu nhẹ Ultraweave được trang bị tinh chỉnh tối ưu hỗ trợ chuyển động nhanh nhẹn, ôm chân chắc chắn và phản hồi nhạy trên dòng Ultra giúp tốc độ của bạn đạt đến cực hạn trên sân 5 - 7 người.",
+		"price": 2000000,
+		"discountPrice": 0,
+		"rating": 4.8,
+		"numReviews": 39,
+		"isPublished": true,
+		"variants": [
+			{
+				"color": "Pink/Black",
+				"hexCode": "#BF3974",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771897217/1_e4tluq.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771897225/2_pzqwzp.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771897227/3_e5elxn.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771897226/4_bavspn.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771897228/5_vnwkk0.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "PUMA-ULT-MAT-PNK",
+				"price": 1950000
+			},
+			{
+				"color": "Yellow Orange",
+				"hexCode": "#FFA500",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771897217/1_d8piun.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771897217/2_sgcobx.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771897217/3_o1pwpa.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771897218/4_kqtbbi.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771897225/5_jpfqto.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "PUMA-ULT-MAT-YEL",
+				"price": 1950000
+			},
+			{
+				"color": "Pink/Mint Blue",
+				"hexCode": "#73CFDE",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771897399/1_yzkqe2.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771897396/2_vcad23.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771897397/3_crmwfg.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771897401/4_b71voe.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771897398/5_o3k4nr.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "PUMA-ULT6-MAT-PNK",
+				"price": 2100000
+			}
+		]
+	},
+	{
+		"name": "Puma Ultra Pro Cage TT",
+		"slug": "puma-ultra-pro-cage-tt",
+		"_brandSlug": "puma",
+		"_categorySlug": "giay-san-co-nhan-tao",
+		"description": "Công nghệ Ultraweave siêu nhẹ kết hợp khung Cage gia cố mang đến sự ôm chân chắc chắn, hỗ trợ tăng tốc nhanh và giữ thăng bằng khi đổi hướng.",
+		"price": 2600000,
+		"discountPrice": 0,
+		"rating": 4.9,
+		"numReviews": 43,
+		"isPublished": true,
+		"variants": [
+			{
+				"color": "White/Orange",
+				"hexCode": "#FFFFFF",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771897836/1_xc1ywo.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771897824/2_xlbjql.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771897914/3_bwout8.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771897839/4_oudwp6.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771897849/5_j4zcvy.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "PUMA-ULT5-PRO-WHT",
+				"price": 2800000
+			},
+			{
+				"color": "Silver/Yellow",
+				"hexCode": "#C0C0C0",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771897930/1_x1fdoy.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771897939/2_uf1heg.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771898109/3_novvra.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771898111/4_g5u542.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771898178/5_fokxs0.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "PUMA-ULT5-PRO-SLV",
+				"price": 2800000
+			},
+			{
+				"color": "Blue/White/Red",
+				"hexCode": "#0000FF",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771897968/1_weaetm.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771897943/2_z5hewq.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771897976/3_jpsdpa.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771898419/4_bijlui.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771898421/5_ioqtye.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "PUMA-ULT6-PRO-BLU",
+				"price": 2900000
+			}
+		]
+	},
+	{
+		"name": "Puma Ultra Ultimate Cage TT",
+		"slug": "puma-ultra-ultimate-cage-tt",
+		"_brandSlug": "puma",
+		"_categorySlug": "giay-san-co-nhan-tao",
+		"description": "Phiên bản đỉnh cao cho sân 5-7 người, tối ưu cả tốc độ lẫn độ ổn định. Lớp Ultraweave siêu nhẹ phối hợp với khung Cage gia cố tạo cảm giác ôm chân chắc chắn, hỗ trợ bứt phá và kiểm soát khi thay đổi hướng.",
+		"price": 3500000,
+		"discountPrice": 0,
+		"rating": 4.8,
+		"numReviews": 22,
+		"isPublished": true,
+		"variants": [
+			{
+				"color": "Lime Green",
+				"hexCode": "#98FF98",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771898717/1_p301y8.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771898719/2_giwbhp.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771898721/3_qiroii.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771898721/4_e25vrt.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771898721/5_funwzd.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "PUMA-ULT-CAGE-LIME",
+				"price": 3500000
+			},
+			{
+				"color": "Yellow/White",
+				"hexCode": "#FFFF00",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771898725/1_luwxb8.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771898726/2_b1evkq.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771898726/3_ycgd7a.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771898734/4_mfceey.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771898767/5_c5me81.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "PUMA-ULT-CAGE-YEL",
+				"price": 3500000
+			}
+		]
+	},
+	{
+		"name": "Puma Ultra 3.4 TT",
+		"slug": "puma-ultra-34-tt",
+		"_brandSlug": "puma",
+		"_categorySlug": "giay-san-co-nhan-tao",
+		"description": "Thiết kế tối ưu cho tốc độ, Puma Ultra 3.4 TT mang đến cảm giác nhẹ và thoải mái khi di chuyển liên tục. Form ôm gọn hỗ trợ tăng tốc, rê dắt và xoay trở mượt mà, kết hợp đế TF với độ bám ổn định giúp bạn tự tin bứt phá trên sân cỏ.",
+		"price": 1800000,
+		"discountPrice": 0,
+		"rating": 4.6,
+		"numReviews": 48,
+		"isPublished": true,
+		"variants": [
+			{
+				"color": "Grey/Orange",
+				"hexCode": "#808080",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771898777/1_klajmv.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771898888/2_dt5dfc.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771898855/3_z01f5m.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771898783/4_mb0n2j.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1771898788/5_sqdq4l.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "PUMA-ULT34-GRY",
+				"price": 1800000
+			}
+		]
+	},
+	{
+		"name": "Adidas Top Sala Competition II",
+		"slug": "adidas-top-sala-competition-ii",
+		"_brandSlug": "adidas",
+		"_categorySlug": "giay-futsal",
+		"description": "Mẫu giày futsal chuyên dụng, thiết kế siêu nhẹ với mũi giày bọc da lộn hỗ trợ chích mũi và xử lý bóng không gian hẹp cực tốt.",
+		"price": 2000000,
+		"discountPrice": 1850000,
+		"rating": 4.7,
+		"numReviews": 15,
+		"isPublished": true,
+		"variants": [
+			{
+				"color": "Lime Green",
+				"hexCode": "#CCFF00",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773044698/1_jzwooj.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773044699/2_so8jmk.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773044699/3_ppznmg.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773044736/4_vpjoij.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773044803/5_lfzxss.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "ADI-TOPSALA-LIME",
+				"price": 2000000
+			},
+			{
+				"color": "Black/White",
+				"hexCode": "#000000",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773044667/1_otgjen.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773044667/2_llc8ff.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773044667/3_uxfy0g.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773044668/4_g0jel4.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773044668/5_mv3mfo.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "ADI-TOPSALA-BLK-WHT",
+				"price": 2000000
+			},
+			{
+				"color": "Black/Red",
+				"hexCode": "#FF0000",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773044652/1_dmzbwf.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773044652/2_i06iuq.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773044652/3_x1qjpi.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773044653/4_xl0zas.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773044652/5_kxiroj.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "ADI-TOPSALA-BLK-RED",
+				"price": 2000000
+			}
+		]
+	},
+	{
+		"name": "Asics Calcetto WD 9 IC",
+		"slug": "asics-calcetto-wd-9-ic",
+		"_brandSlug": "asics",
+		"_categorySlug": "giay-futsal",
+		"description": "Form giày bè (wide) chuẩn cho người châu Á. Bề mặt upper mềm mại mang lại cảm giác bóng thật chân và độ êm ái cao.",
+		"price": 1800000,
+		"discountPrice": 0,
+		"rating": 4.6,
+		"numReviews": 20,
+		"isPublished": true,
+		"variants": [
+			{
+				"color": "Blue",
+				"hexCode": "#0000FF",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773044987/1_ym4oyv.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773044987/2_hizwdv.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773044988/3_bgwmpw.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773044988/4_twc41s.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773044989/5_aethoq.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "ASI-CALC-BLU",
+				"price": 1800000
+			},
+			{
+				"color": "Lime Green",
+				"hexCode": "#32CD32",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773044996/1_bggxzt.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773044996/2_jhlfsp.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045001/3_yziqzj.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045001/4_i5pn1a.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045002/5_wznrzy.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "ASI-CALC-LIME",
+				"price": 1800000
+			},
+			{
+				"color": "Black",
+				"hexCode": "#000000",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773044977/1_ivznxj.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773044977/2_fs9hde.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773044978/3_wqpo6s.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773044978/4_qgfm2n.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773044983/5_nts1oq.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "ASI-CALC-BLK",
+				"price": 1800000
+			}
+		]
+	},
+	{
+		"name": "Asics DS Light Club TF Wide",
+		"slug": "asics-ds-light-club-tf-wide",
+		"_brandSlug": "asics",
+		"_categorySlug": "giay-futsal",
+		"description": "Dòng DS Light huyền thoại nay có thêm bản Wide ôm gọn bàn chân bè. Bộ đệm gót Gel êm ái giảm thiểu chấn thương gót và đầu gối.",
+		"price": 2100000,
+		"discountPrice": 1950000,
+		"rating": 4.8,
+		"numReviews": 35,
+		"isPublished": true,
+		"variants": [
+			{
+				"color": "White/Pink",
+				"hexCode": "#ED225B",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045162/1_ted3ge.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045163/2_ie43nc.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045165/3_isca1n.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045166/4_hzcath.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045169/5_vmyjlx.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "ASI-DSLIGHT-WHT-PNK",
+				"price": 2100000
+			},
+			{
+				"color": "White/Neon Green",
+				"hexCode": "#83DA67",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045172/1_u9thsv.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045173/2_vbjmlx.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045173/3_sypgxk.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045175/4_ark3qf.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045177/5_rqijsn.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "ASI-DSLIGHT-WHT-NEON",
+				"price": 2100000
+			},
+			{
+				"color": "Blue",
+				"hexCode": "#0000FF",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045185/1_owkyju.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045186/2_jj3njl.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045187/3_brjhbj.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045190/4_osnbly.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045191/5_n4u4ii.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "ASI-DSLIGHT-BLU",
+				"price": 2100000
+			}
+		]
+	},
+	{
+		"name": "Desporte Sao Luis KI Pro I",
+		"slug": "desporte-sao-luis-ki-pro-i",
+		"_brandSlug": "desporte",
+		"_categorySlug": "giay-futsal",
+		"description": "Ông vua mặt sân sàn Futsal. Lớp da lộn cao cấp cùng đệm Poron mang lại trải nghiệm đỉnh cao của thương hiệu nội địa Nhật Bản.",
+		"price": 2800000,
+		"discountPrice": 0,
+		"rating": 4.9,
+		"numReviews": 12,
+		"isPublished": true,
+		"variants": [
+			{
+				"color": "Black",
+				"hexCode": "#000000",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045317/1_xfp4he.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045318/2_pzzvxh.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045320/3_jlut5d.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045324/4_zv4gjf.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045324/5_ecmgvn.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "DES-SAO-BLK",
+				"price": 2800000
+			}
+		]
+	},
+	{
+		"name": "Joma DZ-7 Dyego IN 2582",
+		"slug": "joma-dz-7-dyego-in-2582",
+		"_brandSlug": "joma",
+		"_categorySlug": "giay-futsal",
+		"description": "Được thiết kế riêng với nguồn cảm hứng từ siêu sao Dyego. Bộ đế bám sàn vượt trội, da xịn, siêu bền bỉ.",
+		"price": 2200000,
+		"discountPrice": 0,
+		"rating": 4.7,
+		"numReviews": 18,
+		"isPublished": true,
+		"variants": [
+			{
+				"color": "White/Orange/Blue",
+				"hexCode": "#DE5759",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045381/1_dp4uxe.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045381/2_x8l84b.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045382/3_zxnqkn.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045382/4_e2f1mo.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045383/5_f6xmio.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "JOM-DZ7-WHT-ORG-BLU",
+				"price": 2200000
+			},
+			{
+				"color": "White/Blue",
+				"hexCode": "#0000FF",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045391/1_tvcquk.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045392/2_bskywd.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045392/3_yjmil6.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045396/4_geogab.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045397/5_xme8qk.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "JOM-DZ7-WHT-BLU",
+				"price": 2200000
+			},
+			{
+				"color": "White/Ocean Blue",
+				"hexCode": "#296192",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045427/1_yc4jfa.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045427/2_yaecbj.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045433/4_stzgcd.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045430/3_o5dgnw.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045434/5_vf9mmc.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "JOM-DZ7-WHT-OCN",
+				"price": 2200000
+			},
+			{
+				"color": "White/Mint Green",
+				"hexCode": "#4DC9C9",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045438/1_uklmom.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045439/2_m0o4ia.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045440/3_q3yl5l.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045444/4_fxlagr.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045444/5_bwxr0t.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "JOM-DZ7-WHT-MINT",
+				"price": 2200000
+			}
+		]
+	},
+	{
+		"name": "Joma FS Reactive TF 2432",
+		"slug": "joma-fs-reactive-tf-2432",
+		"_brandSlug": "joma",
+		"_categorySlug": "giay-futsal",
+		"description": "Sử dụng công nghệ đệm Reactive cao cấp từ Joma, hấp thụ lực tốt và hoàn trả năng lượng ấn tượng trong từng bước chạy.",
+		"price": 1900000,
+		"discountPrice": 1750000,
+		"rating": 4.6,
+		"numReviews": 22,
+		"isPublished": true,
+		"variants": [
+			{
+				"color": "White/Neon Yellow",
+				"hexCode": "#C7CE15",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045693/1_pemzon.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045694/2_y51wp1.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045697/3_hiuevn.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045698/4_edtkdu.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045701/5_emjhxd.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "JOM-FSREA-WHT-NYEL",
+				"price": 1900000
+			},
+			{
+				"color": "White/Blue",
+				"hexCode": "#4CA4B2",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045704/1_lduzj9.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045705/2_pxmpji.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045708/3_glczwa.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045709/4_teszsm.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045711/5_athvmh.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "JOM-FSREA-WHT-BLU",
+				"price": 1900000
+			},
+			{
+				"color": "White/Lime Green",
+				"hexCode": "#C6D761",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045721/1_y8nvht.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045724/2_dzayce.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045725/3_fwrvok.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045728/4_a7dwil.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045729/5_pzklew.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "JOM-FSREA-WHT-LIME",
+				"price": 1900000
+			},
+			{
+				"color": "White/Mint Green",
+				"hexCode": "#14998F",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045734/1_gdtvvt.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045735/2_z5oy2k.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045738/3_uek6xb.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045740/4_ejs5js.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045744/5_ktec6z.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "JOM-FSREA-WHT-MINT",
+				"price": 1900000
+			},
+			{
+				"color": "White/Red",
+				"hexCode": "#FF0000",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045681/1_paqq8e.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045681/2_exvk7v.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045685/3_eyw3vm.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045686/4_wxezcc.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045689/5_tdsz5z.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "JOM-FSREA-WHT-RED",
+				"price": 1900000
+			},
+			{
+				"color": "Navy/White",
+				"hexCode": "#000080",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045747/1_crixl2.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045748/2_cstkrk.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045751/3_nofh4e.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045752/4_h8onqs.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773045756/5_zumlc0.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "JOM-FSREA-NVY-WHT",
+				"price": 1900000
+			}
+		]
+	},
+	{
+		"name": "Joma Top Flex Rebound IN Hexa 2552",
+		"slug": "joma-top-flex-rebound-in-hexa-2552",
+		"_brandSlug": "joma",
+		"_categorySlug": "giay-futsal",
+		"description": "Quái vật sân sàn. Da thật nguyên mảng uốn dẻo linh hoạt, kết hợp bộ đệm Rebound thế hệ mới siêu êm và phản hồi lực tối đa.",
+		"price": 2400000,
+		"discountPrice": 2200000,
+		"rating": 4.9,
+		"numReviews": 65,
+		"isPublished": true,
+		"variants": [
+			{
+				"color": "White/Purple",
+				"hexCode": "#573E77",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046063/1_oz3shp.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046063/2_nc91ns.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046064/3_rpxhqy.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046070/4_tjfs21.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046075/5_cuzby9.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "JOM-TOP-WHT-PURP",
+				"price": 2400000
+			},
+			{
+				"color": "White/Yellow",
+				"hexCode": "#B48D54",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046078/1_uoh2wh.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046079/2_mehzj4.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046083/3_juzgyn.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046086/4_ikwgi7.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046087/5_ydecvr.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "JOM-TOP-WHT-YEL",
+				"price": 2400000
+			},
+			{
+				"color": "White/Blue",
+				"hexCode": "#1E4CA0",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046091/1_goqd3g.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046093/2_odo7rz.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046095/3_eiewdi.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046098/4_bam8jq.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046099/5_awdf1p.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "JOM-TOP-WHT-BLU",
+				"price": 2400000
+			},
+			{
+				"color": "Yellow/Grey",
+				"hexCode": "#CDA01F",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046469/1_n1gkua.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046470/2_xceufi.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046473/3_gratuc.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046474/4_bifyyw.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046476/5_iatdsl.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "JOM-TOP-YEL-GRY",
+				"price": 2400000
+			},
+			{
+				"color": "Yellow/Black",
+				"hexCode": "#FFFF00",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046459/1_mr3xo9.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046460/2_vi4y2k.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046460/3_rcskyu.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046465/4_gkhrpz.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046466/5_utzzge.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "JOM-TOP-YEL-BLK",
+				"price": 2400000
+			}
+		]
+	},
+	{
+		"name": "Kamito Artista KL TF",
+		"slug": "kamito-artista-kl-tf",
+		"_brandSlug": "kamito",
+		"_categorySlug": "giay-futsal",
+		"description": "Thương hiệu Việt Nam với chất lượng quốc tế. Da Kangaroo mượt mà phần mũi giày giúp kiểm soát bóng tinh tế.",
+		"price": 1500000,
+		"discountPrice": 0,
+		"rating": 4.5,
+		"numReviews": 30,
+		"isPublished": true,
+		"variants": [
+			{
+				"color": "Cream/Red",
+				"hexCode": "#FFFDD0",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046651/1_kuqtvw.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046652/2_xje3ms.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046655/3_cccyto.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046657/4_kltchk.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046659/5_khftuo.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "KAM-ART-CRM-RED",
+				"price": 1500000
+			},
+			{
+				"color": "Red",
+				"hexCode": "#FF0000",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046623/1_hza9tx.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046624/2_jzgjn8.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046627/3_jjcryb.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046629/4_p61eu3.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046630/5_nv9dxr.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "KAM-ART-RED",
+				"price": 1500000
+			},
+			{
+				"color": "Red/White",
+				"hexCode": "#FFFFFF",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046637/1_cob2n3.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046642/2_joi03w.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046643/3_ed9wqn.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046646/4_zkjwnv.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046648/5_haicxj.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "KAM-ART-RED-WHT",
+				"price": 1500000
+			}
+		]
+	},
+	{
+		"name": "Mizuno Alpha 3 Elite AS",
+		"slug": "mizuno-alpha-3-elite-as",
+		"_brandSlug": "mizuno",
+		"_categorySlug": "giay-futsal",
+		"description": "Dòng giày tốc độ cao cấp mới của Mizuno. Upper dệt nguyên khối cực nhẹ, công nghệ bọt Mizuno Enerzy tối ưu khả năng bứt tốc.",
+		"price": 3100000,
+		"discountPrice": 2900000,
+		"rating": 4.8,
+		"numReviews": 25,
+		"isPublished": true,
+		"variants": [
+			{
+				"color": "White/Blue",
+				"hexCode": "#FFFFFF",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046796/1_a2jbdv.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046797/2_xowkyx.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046803/3_gbzdxh.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046805/4_ffgqkz.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046806/5_pct7qq.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "MIZ-ALP3-ELI-WHT-BLU",
+				"price": 3100000
+			},
+			{
+				"color": "Black/Navy",
+				"hexCode": "#000000",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046771/1_n538f0.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046772/2_jwdlod.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046776/3_srbz0r.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046777/4_v5pubv.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046781/5_kqvua6.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "MIZ-ALP3-ELI-BLK-NVY",
+				"price": 3100000
+			},
+			{
+				"color": "Red/Black",
+				"hexCode": "#FF0000",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046784/1_fledwc.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046787/2_tsemqc.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046789/3_vfxkk4.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046790/4_tudtdq.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773046793/5_u4gp3f.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "MIZ-ALP3-ELI-RED-BLK",
+				"price": 3100000
+			}
+		]
+	},
+	{
+		"name": "Mizuno Alpha 3 Select AS",
+		"slug": "mizuno-alpha-3-select-as",
+		"_brandSlug": "mizuno",
+		"_categorySlug": "giay-futsal",
+		"description": "Phân khúc phổ thông của dòng Alpha. Mang thiết kế hiện đại, trẻ trung, trọng lượng nhẹ phù hợp cho người chơi linh hoạt.",
+		"price": 1800000,
+		"discountPrice": 0,
+		"rating": 4.4,
+		"numReviews": 15,
+		"isPublished": true,
+		"variants": [
+			{
+				"color": "Pink/Orange",
+				"hexCode": "#FFC0CB",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047000/1_paslfb.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047002/2_nh1p7c.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047004/3_r0ouhq.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047007/4_yfkuw8.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047009/5_xvibsa.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "MIZ-ALP3-SEL-PNK-ORG",
+				"price": 1800000
+			},
+			{
+				"color": "White/Pink",
+				"hexCode": "#FFFFFF",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047012/1_pmkavm.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047032/2_jodfwa.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047033/3_wadpod.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047040/4_ao0fae.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047042/5_jrlicf.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "MIZ-ALP3-SEL-WHT-PNK",
+				"price": 1800000
+			}
+		]
+	},
+	{
+		"name": "Mizuno Morelia Neo Sala Beta Japan TF",
+		"slug": "mizuno-morelia-neo-sala-beta-japan-tf",
+		"_brandSlug": "mizuno",
+		"_categorySlug": "giay-futsal",
+		"description": "Tuyệt tác 'Made in Japan' siêu nhẹ, siêu êm. Lưỡi gà liền Beta dệt kim ôm khít cổ chân như một chiếc tất.",
+		"price": 4200000,
+		"discountPrice": 0,
+		"rating": 5.0,
+		"numReviews": 10,
+		"isPublished": true,
+		"variants": [
+			{
+				"color": "White/Yellow",
+				"hexCode": "#D4B876",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047128/1_louqqr.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047129/2_e8unzd.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047132/3_vrtb4a.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047135/4_rrpfjh.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047137/5_zlh9p4.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "MIZ-MOR-BETA-WHT-YEL",
+				"price": 4200000
+			},
+			{
+				"color": "White/Blue",
+				"hexCode": "#8CC8E8",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047142/1_do9dcf.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047145/2_mdxfsk.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047146/3_ybyuzz.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047149/4_x4grxo.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047150/5_vwbh40.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "MIZ-MOR-BETA-WHT-BLU",
+				"price": 4200000
+			}
+		]
+	},
+	{
+		"name": "Mizuno Morelia Sala Japan TF",
+		"slug": "mizuno-morelia-sala-japan-tf",
+		"_brandSlug": "mizuno",
+		"_categorySlug": "giay-futsal",
+		"description": "Biểu tượng kiểm soát và cổ điển từ Nhật Bản. Da K-Leather thượng hạng phần mũi cho cảm giác bóng chân thực nhất.",
+		"price": 3800000,
+		"discountPrice": 3600000,
+		"rating": 4.9,
+		"numReviews": 40,
+		"isPublished": true,
+		"variants": [
+			{
+				"color": "Silver/Yellow",
+				"hexCode": "#C0C0C0",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047319/1_pkjxxx.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047318/2_mfbins.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047321/3_nbmhbn.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047330/4_aknhea.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047333/5_ey832s.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "MIZ-MOR-SALA-SLV-YEL",
+				"price": 3800000
+			},
+			{
+				"color": "White/Yellow",
+				"hexCode": "#FFFF00",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047366/1_srcsvi.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047368/2_kbhy9b.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047370/3_mjrq9k.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047376/4_gxe9yb.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047379/5_pqml6r.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "MIZ-MOR-SALA-WHT-YEL",
+				"price": 3800000
+			},
+			{
+				"color": "White/Green",
+				"hexCode": "#3AB529",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047474/1_amb1st.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047476/2_hsyjn2.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047481/4_akg7w8.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047478/3_bdwu1j.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047483/5_s8ovxd.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "MIZ-MOR-SALA-WHT-GRN",
+				"price": 3800000
+			},
+			{
+				"color": "White/Black",
+				"hexCode": "#FFFFFF",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047352/1_dre3bv.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047355/2_ixpiaa.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047357/3_ey8zll.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047360/4_jjtcly.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047362/5_bxpgjh.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "MIZ-MOR-SALA-WHT-BLK",
+				"price": 3800000
+			},
+			{
+				"color": "Red/White",
+				"hexCode": "#FF0000",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047336/1_s7ybmz.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047339/2_ydgqri.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047341/3_g9yidu.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047344/4_bdathp.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047346/5_oikn3t.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "MIZ-MOR-SALA-RED-WHT",
+				"price": 3800000
+			}
+		]
+	},
+	{
+		"name": "Nike React Tiempo Legend 9 Pro IC",
+		"slug": "nike-react-tiempo-legend-9-pro-ic",
+		"_brandSlug": "nike",
+		"_categorySlug": "giay-futsal",
+		"description": "Đế bằng IC lý tưởng cho sân Futsal. Sự kết hợp giữa chất da thật và bộ đệm React tạo nên sự êm ái hoàn hảo.",
+		"price": 2700000,
+		"discountPrice": 0,
+		"rating": 4.8,
+		"numReviews": 21,
+		"isPublished": true,
+		"variants": [
+			{
+				"color": "Bronze/Gold",
+				"hexCode": "#CD7F32",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047735/1_lsgmw0.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047737/2_dcs26d.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047740/3_pdvy5a.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047742/4_v9nnsl.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047751/5_jiths2.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "NIKE-RTIEM-BRZ",
+				"price": 2700000
+			}
+		]
+	},
+	{
+		"name": "Nike Street Gato",
+		"slug": "nike-street-gato",
+		"_brandSlug": "nike",
+		"_categorySlug": "giay-futsal",
+		"description": "Đôi giày mang phong cách bóng đá đường phố, vừa thoải mái trên sân nhỏ, vừa dễ dàng phối đồ đi dạo thường ngày.",
+		"price": 1950000,
+		"discountPrice": 1800000,
+		"rating": 4.7,
+		"numReviews": 50,
+		"isPublished": true,
+		"variants": [
+			{
+				"color": "Yellow/White",
+				"hexCode": "#FFFF00",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047840/1_ajccig.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047843/2_raavvb.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047846/3_ekoljo.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047848/4_v4xgat.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047852/5_jtkb8n.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "NIKE-GATO-YEL-WHT",
+				"price": 1950000
+			},
+			{
+				"color": "Royal Blue",
+				"hexCode": "#4169E1",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047867/1_ric0xr.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047870/2_vzr0xu.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047873/3_vf6yoe.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047876/4_rxj1vg.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047877/5_amlmvk.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "NIKE-GATO-RBLU",
+				"price": 1950000
+			},
+			{
+				"color": "Navy/White",
+				"hexCode": "#000080",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047881/1_snpvjg.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047882/2_x9y1aw.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047885/3_hkuiy8.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047888/4_md63bb.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047890/5_hrc7ky.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "NIKE-GATO-NVY-WHT",
+				"price": 1950000
+			},
+			{
+				"color": "Grey/Mint Green",
+				"hexCode": "#36C196",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047855/1_q4szz0.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047857/2_fkvzgf.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047860/3_sx9kbe.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047862/4_e9c1hh.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047865/5_gkbwke.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "NIKE-GATO-GRY-BLU",
+				"price": 1950000
+			},
+			{
+				"color": "Red",
+				"hexCode": "#FF0000",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047755/1_zh0f34.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047757/2_twuygg.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047760/3_gzghoj.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047763/4_wd06bn.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773047765/5_t3wqoe.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "NIKE-GATO-RED",
+				"price": 1950000
+			}
+		]
+	},
+	{
+		"name": "Nike Tiempo Legend 10 Academy IC",
+		"slug": "nike-tiempo-legend-10-academy-ic",
+		"_brandSlug": "nike",
+		"_categorySlug": "giay-futsal",
+		"description": "Thế hệ Tiempo mới nhẹ hơn với chất da tổng hợp FlyTouch Lite, bám sân Futsal và đường phố một cách hoàn hảo.",
+		"price": 1900000,
+		"discountPrice": 0,
+		"rating": 4.5,
+		"numReviews": 18,
+		"isPublished": true,
+		"variants": [
+			{
+				"color": "Blue/White",
+				"hexCode": "#0000FF",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048154/1_rvbt39.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048157/2_vd1yln.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048160/3_pabg81.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048206/4_e2kuau.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048164/5_wb66pm.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "NIKE-TIEM10-BLU-WHT",
+				"price": 1900000
+			}
+		]
+	},
+	{
+		"name": "Zocker Inspire Pro 2 TF SNS 009",
+		"slug": "zocker-inspire-pro-2-tf-sns-009",
+		"_brandSlug": "zocker",
+		"_categorySlug": "giay-futsal",
+		"description": "Giày Việt thiết kế tối ưu sân nhân tạo và futsal. Nổi bật với nhiều màu sắc bắt mắt và form giày êm ái.",
+		"price": 950000,
+		"discountPrice": 0,
+		"rating": 4.4,
+		"numReviews": 11,
+		"isPublished": true,
+		"variants": [
+			{
+				"color": "Orange/Yellow",
+				"hexCode": "#FFA500",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048245/1_srqepi.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048248/2_gnyfc9.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048251/3_nkbpos.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048254/4_tpleu0.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048257/5_rbxa6m.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "ZOC-INS2-ORG-YEL",
+				"price": 950000
+			},
+			{
+				"color": "White/Pink",
+				"hexCode": "#FFFFFF",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048347/1_xyipli.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048349/2_dwgcmr.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048352/3_sivt0d.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048355/4_b8h4bs.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048358/5_aiwblz.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "ZOC-INS2-WHT-PNK",
+				"price": 950000
+			},
+			{
+				"color": "Purple/White",
+				"hexCode": "#800080",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048333/1_qjqukb.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048336/2_fsp9wq.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048339/3_onm6nf.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048341/4_u1heri.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048344/5_mnyyqa.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "ZOC-INS2-PURP-WHT",
+				"price": 950000
+			},
+			{
+				"color": "Blue/White",
+				"hexCode": "#0000FF",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048360/1_y4q9ky.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048363/2_fowpey.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048365/3_e4icsd.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048369/4_yakjvz.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048372/5_ugont9.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "ZOC-INS2-BLU-WHT",
+				"price": 950000
+			},
+			{
+				"color": "Black/Yellow",
+				"hexCode": "#000000",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048262/1_tjxkbq.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048264/2_xmhamx.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048268/3_wazuue.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048270/4_fgmgc7.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048273/5_ravj73.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "ZOC-INS2-BLK-YEL",
+				"price": 950000
+			},
+			{
+				"color": "Red/White",
+				"hexCode": "#FF0000",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048275/1_ngbjxm.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048279/2_z77pr4.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048282/3_tahf6y.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048323/5_lewwqr.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048330/4444_xnngg5.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "ZOC-INS2-RED-WHT",
+				"price": 950000
+			}
+		]
+	},
+	{
+		"name": "Zocker Inspire Pro TF SNS 005",
+		"slug": "zocker-inspire-pro-tf-sns-005",
+		"_brandSlug": "zocker",
+		"_categorySlug": "giay-futsal",
+		"description": "Một phiên bản Inspire màu cá tính, đế bám dính tốt phù hợp cho những pha bứt tốc liên tục.",
+		"price": 900000,
+		"discountPrice": 0,
+		"rating": 4.3,
+		"numReviews": 8,
+		"isPublished": true,
+		"variants": [
+			{
+				"color": "Pink/Blue",
+				"hexCode": "#FFC0CB",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048727/1_ly3a0x.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048773/2_ehfv5x.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048776/3_faazfb.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048787/4_j8pomp.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048798/5_slqhap.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "ZOC-INS1-PNK-BLU",
+				"price": 900000
+			},
+			{
+				"color": "Black/Pink",
+				"hexCode": "#000000",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048662/1_hsr1tq.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048666/2_q07aax.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048670/3_eozcu3.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048716/4_n2t4yw.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048723/5_yoy3d9.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "ZOC-INS1-BLK-PNK",
+				"price": 900000
+			}
+		]
+	},
+	{
+		"name": "Zocker Winner Energy TF",
+		"slug": "zocker-winner-energy-tf",
+		"_brandSlug": "zocker",
+		"_categorySlug": "giay-futsal",
+		"description": "Năng lượng bùng nổ cho mỗi bước chạy. Form giày chuẩn chân người Việt, độ bền cao, cày ải tốt trên mọi mặt sân nhỏ.",
+		"price": 1050000,
+		"discountPrice": 0,
+		"rating": 4.6,
+		"numReviews": 15,
+		"isPublished": true,
+		"variants": [
+			{
+				"color": "Silver",
+				"hexCode": "#C0C0C0",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048865/1_nin3xr.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048868/2_aba2cq.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048874/3_ixiqbk.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048879/4_rs3waf.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048882/5_xpl6th.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "ZOC-WIN-SLV",
+				"price": 1050000
+			},
+			{
+				"color": "Orange/Black",
+				"hexCode": "#FFA500",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048886/1_us6ihg.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048889/2_n94dq6.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048892/3_ceqcos.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048895/4_euoa0w.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048898/5_tinpki.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "ZOC-WIN-ORG-BLK",
+				"price": 1050000
+			},
+			{
+				"color": "White",
+				"hexCode": "#FFFFFF",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773049015/1_m5u0hs.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773049019/2_td8cst.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773049023/3_cxl6jd.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773049025/4_j27zpx.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773049027/5_ljywpm.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "ZOC-WIN-WHT",
+				"price": 1050000
+			},
+			{
+				"color": "Blue",
+				"hexCode": "#0000FF",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773049031/1_kym22w.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773049034/2_kwb9c9.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773049036/3_v2ytfm.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773049039/4_ehs62a.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773049042/5_oahcb7.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "ZOC-WIN-BLU",
+				"price": 1050000
+			},
+			{
+				"color": "Black",
+				"hexCode": "#000000",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048901/1_jbvs06.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048905/2_fozbhc.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048908/3_ej41r4.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048911/4_hwbjpq.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048915/5_rjtubj.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "ZOC-WIN-BLK",
+				"price": 1050000
+			},
+			{
+				"color": "Red",
+				"hexCode": "#FF0000",
+				"images": [
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048919/1_tvgpxh.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048923/2_otibcn.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048930/3_bsmzmi.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773048956/4_qus4qb.jpg",
+					"https://res.cloudinary.com/ddfi4fdao/image/upload/v1773049014/5_lkpaez.jpg"
+				],
+				"sizes": [
+					{ "size": 39, "quantity": 10 },
+					{ "size": 40, "quantity": 15 },
+					{ "size": 41, "quantity": 20 },
+					{ "size": 42, "quantity": 15 },
+					{ "size": 43, "quantity": 5 }
+				],
+				"sku": "ZOC-WIN-RED",
+				"price": 1050000
+			}
+		]
+	}
+]
